@@ -1,30 +1,4 @@
-# Jose (77 horas)
-
-***
-* Enviar JSON con solicitud de crear un juego(3 horas)
-* Recibir JSON de confirmación del servidor (2 horas) 
-* Adición de la lista de fichas y su respectiva cantidad y valor en el servidor para conformar el pool de fichas (5 horas)
-* Creación de pantalla de espera(3 horas) 
-* Mostrar fichas de cada jugador en su respectivo cliente (6 horas)
-* Graficar botones de Scrabble y Pasar Turno(3 horas)
-* Graficar la cuadrícula(5 horas)
-* Investigación sobre implementación de interfaz gráfica(2 horas)
-* Creación de botones “Crear juego” y “Unirse a juego” (2 horas)
-* Diseño de la ventana(2 horas)
-* Creación de entrada o input en donde introducir el nombre(2 horas)
-* Verificar que se haya colocado al menos una ficha antes de mandar el JSON(5 horas) 
-* Obtener el string de los nodos enlazados en el tablero y enviar un JSON con la palabra formada al servidor(7 horas)
-* Sacar la cantidad de fichas del pool que se usaron en el turno y dárselas al jugador que presionó el botón(5 horas)
-* Continuar con el ciclo de turnos(3 horas)
-* Investigación de SMS en C++(6 horas)
-* Enviar JSON con la palabra a verificar(4 horas)
-* Establecer el número al cual se le van a enviar SMS(2 horas)
-* Interpretar la respuesta del experto(4 horas)
-* Agregar las palabras aceptadas al diccionario(4 horas)
-* Agregar el puntaje respectivo cuando se agrega la palabra(2 horas)
-
-***
-# Ruben(78 horas)
+# Salas Ramírez Rubén(78 horas)
 
 ***
 * Crear un método para escoger aleatoriamente 7 fichas de la lista, por jugador (5 horas)
@@ -49,7 +23,7 @@
 * Actualizar las puntuaciones gráficamente después de cada turno (5 horas)
 
 ***
-# Andrey(75 horas)
+# Sánchez Saborío Andrey(75 horas)
 
 ***
 * Creación de entrada o input para introducir el código de enlace (2 horas)
@@ -73,5 +47,31 @@
 * Comparar las cantidades de los puntajes de todos los jugadores(2 horas)
 * Ordenar los jugadores por puntaje(4 horas)
 * Graficarlos en el cliente de cada jugador (5 horas)
+
+***
+# Solano Mora José Andrés (77 horas)
+
+***
+* Enviar JSON con solicitud de crear un juego(3 horas)
+* Recibir JSON de confirmación del servidor (2 horas) 
+* Adición de la lista de fichas y su respectiva cantidad y valor en el servidor para conformar el pool de fichas (5 horas)
+* Creación de pantalla de espera(3 horas) 
+* Mostrar fichas de cada jugador en su respectivo cliente (6 horas)
+* Graficar botones de Scrabble y Pasar Turno(3 horas)
+* Graficar la cuadrícula(5 horas)
+* Investigación sobre implementación de interfaz gráfica(2 horas)
+* Creación de botones “Crear juego” y “Unirse a juego” (2 horas)
+* Diseño de la ventana(2 horas)
+* Creación de entrada o input en donde introducir el nombre(2 horas)
+* Verificar que se haya colocado al menos una ficha antes de mandar el JSON(5 horas) 
+* Obtener el string de los nodos enlazados en el tablero y enviar un JSON con la palabra formada al servidor(7 horas)
+* Sacar la cantidad de fichas del pool que se usaron en el turno y dárselas al jugador que presionó el botón(5 horas)
+* Continuar con el ciclo de turnos(3 horas)
+* Investigación de SMS en C++(6 horas)
+* Enviar JSON con la palabra a verificar(4 horas)
+* Establecer el número al cual se le van a enviar SMS(2 horas)
+* Interpretar la respuesta del experto(4 horas)
+* Agregar las palabras aceptadas al diccionario(4 horas)
+* Agregar el puntaje respectivo cuando se agrega la palabra(2 horas)
 
 ***
