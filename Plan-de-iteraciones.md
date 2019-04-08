@@ -106,4 +106,4 @@
 * Finalización de Segunda Iteración: 31/03/2019
 * Finalización de Tercera Iteración: 4/04/2019
 
-*Horas netas por día por persona: 5.11
+* Horas netas por día por persona: 5.11
