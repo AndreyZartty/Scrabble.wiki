@@ -57,8 +57,53 @@
 
 **Total:** 67 horas
 
-## Horas Asignadas por iteración
+## Horas asignadas por iteración
 
-* Andrey: 
-* José:
-* Rubén:
+### Primera iteración: 84 horas
+
+*Horas estimadas por jugador: 28*
+
+*Horas asignadas por jugador:*
+
+* Andrey: 27 horas
+* José: 27 horas
+* Rubén: 30 horas
+
+### Segunda iteración: 79 horas
+
+*Horas estimadas por jugador: 26,33*
+
+*Horas asignadas por jugador:*
+
+* Andrey: 25 horas
+* José: 28 horas
+* Rubén: 26 horas
+
+### Tercera iteración: 67 horas
+
+*Horas estimadas por jugador: 22,33*
+
+*Horas asignadas por jugador:*
+
+* Andrey: 23 horas
+* José: 22 horas
+* Rubén: 22 horas
+
+## Horas asignadas por jugador
+
+*Horas totales del proyecto: 230*
+
+*Horas estimadas por jugador: 76,67*
+
+* Andrey: 75 horas
+* José: 77 horas
+* Rubén: 78 horas
+
+## Establecimiento de fechas
+
+* Inicio: 21/03/2019
+* Finalización de Primera Iteración: 27/03/2019
+* Finalización de Segunda Iteración: 31/03/2019
+* Finalización de Tercera Iteración: 4/04/2019
+
+*Horas netas por día por persona: 5.11
