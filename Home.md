@@ -3,7 +3,6 @@
 
 
 
-
                                    Area Académica de Ingeniería en Compitadores
 
 
