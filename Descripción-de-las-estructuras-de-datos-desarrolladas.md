@@ -1,1 +1,3 @@
-# 
+**Lista enlazada simple**
+
+  * Se implementarán listas enlazadas para crear las lista de puntos que formarán parte de la malla. En estas, cada punto es un nodo dentro de la lista, y se puede acceder a cada uno para dibujar las líneas. Además de esta implementación, también se deben crear listas de las listas anteriormente creadas, esto para forma la malla de puntos como una lista de listas; en la cual cada fila es una lista de puntos y cada columna son los puntos pertenecientes a las cinco diferentes filas de puntos. 
